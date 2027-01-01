@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootScroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textColor="@color/accent"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:lineSpacingExtra="2dp"
+            android:text="@string/intro"
+            android:textColor="@color/dim"
+            android:textSize="13sp" />
+
+        <!-- 1. 알림 접근 권한 -->
+        <LinearLayout style="@style/Card">
+            <TextView
+                style="@style/CardTitle"
+                android:text="@string/section_permission" />
+            <TextView
+                android:id="@+id/tvNotificationStatus"
+                style="@style/Body"
+                android:text="@string/permission_missing" />
+            <TextView
+                style="@style/DimText"
+                android:text="@string/hint_permission" />
+            <Button
+                android:id="@+id/btnNotificationAccess"
+                style="@style/ActionButton"
+                android:text="@string/btn_permission_missing" />
+        </LinearLayout>
+
+        <!-- 2. 로컬 서버 -->
+        <LinearLayout style="@style/Card">
+            <TextView
+                style="@style/CardTitle"
+                android:text="@string/section_server" />
+            <TextView
+                android:id="@+id/tvServiceStatus"
+                style="@style/Body"
+                android:text="@string/server_stopped" />
+            <TextView
+                style="@style/DimText"
+                android:text="@string/hint_server" />
+            <Button
+                android:id="@+id/btnToggleServer"
+                style="@style/ActionButton"
+                android:text="@string/btn_server_start" />
+        </LinearLayout>
+
+        <!-- 3. 현재 감지된 곡 -->
+        <LinearLayout style="@style/Card">
+            <TextView
+                style="@style/CardTitle"
+                android:text="@string/section_now_playing" />
+            <TextView
+                android:id="@+id/tvTrackTitle"
+                style="@style/TrackTitle"
+                android:text="@string/track_none_title" />
+            <TextView
+                android:id="@+id/tvTrackMeta"
+                style="@style/TrackMeta"
+                android:text="@string/track_none_body" />
+            <TextView
+                android:id="@+id/tvTrackState"
+                style="@style/TrackMeta" />
+        </LinearLayout>
+
+        <!-- 4. 연동 대상 -->
+        <LinearLayout style="@style/Card">
+            <TextView
+                style="@style/CardTitle"
+                android:text="@string/section_filter" />
+            <Switch
+                android:id="@+id/switchOnlyGenie"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="@string/filter_only_genie"
+                android:textColor="@color/text"
+                android:textSize="15sp" />
+            <TextView
+                style="@style/DimText"
+                android:text="@string/filter_only_genie_hint" />
+        </LinearLayout>
+
+        <!-- 5. 배터리 최적화 제외 -->
+        <LinearLayout style="@style/Card">
+            <TextView
+                style="@style/CardTitle"
+                android:text="@string/section_battery" />
+            <TextView
+                android:id="@+id/tvBatteryStatus"
+                style="@style/Body"
+                android:text="@string/battery_missing" />
+            <TextView
+                style="@style/DimText"
+                android:text="@string/hint_battery" />
+            <Button
+                android:id="@+id/btnBattery"
+                style="@style/ActionButton"
+                android:text="@string/btn_battery_on" />
+        </LinearLayout>
+
+        <!-- 안내 -->
+        <LinearLayout style="@style/Card">
+            <TextView
+                style="@style/CardTitle"
+                android:text="@string/section_about" />
+            <TextView
+                style="@style/Body"
+                android:lineSpacingExtra="4dp"
+                android:text="@string/about_body" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

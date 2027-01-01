@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">G2 지니 가사 연동</string>
+    <string name="listener_service_label">G2 지니 가사 알림 접근</string>
+    <string name="intro">지니뮤직 재생 정보를 이 휴대폰 안(127.0.0.1:5288)에서만 G2 지니 가사 앱으로 전달합니다. 녹음·로그인·외부 전송이 없습니다.</string>
+
+    <string name="section_permission">1. 알림 접근 권한</string>
+    <string name="permission_ok">허용됨 — 지니뮤직 재생 정보를 읽을 수 있습니다.</string>
+    <string name="permission_missing">허용 안 됨 — 아래 버튼을 눌러 목록에서 ‘G2 지니 가사 연동’을 켜 주세요.</string>
+    <string name="btn_permission_missing">알림 접근 권한 허용</string>
+    <string name="btn_permission_open">알림 접근 설정 열기</string>
+    <string name="hint_permission">안드로이드 설정 → 알림 → 특별한 접근 → 알림에 접근에서 켤 수 있습니다.</string>
+
+    <string name="section_server">2. 로컬 서버 (127.0.0.1:5288)</string>
+    <string name="server_stopped">중지됨 — ‘로컬 서버 시작’을 눌러 주세요.</string>
+    <string name="server_connecting">시작 중…</string>
+    <string name="server_running_fmt">실행 중 · ws://127.0.0.1:5288 · 연결된 앱 %1$d개</string>
+    <string name="btn_server_start">로컬 서버 시작</string>
+    <string name="btn_server_stop">로컬 서버 중지</string>
+    <string name="hint_server">이 휴대폰의 127.0.0.1 주소로만 열립니다. G2 지니 가사 앱이 자동으로 연결합니다.</string>
+
+    <string name="section_now_playing">3. 현재 감지된 곡</string>
+    <string name="track_none_title">아직 감지된 곡이 없습니다</string>
+    <string name="track_none_body">알림 접근 권한을 허용하고 지니뮤직에서 음악을 재생하면 여기에 곡 정보가 표시됩니다.</string>
+    <string name="track_no_artist">가수 정보 없음</string>
+
+    <string name="section_filter">4. 연동 대상</string>
+    <string name="filter_only_genie">지니뮤직만 연동</string>
+    <string name="filter_only_genie_hint">켜짐: 지니뮤직(com.ktmusic.geniemusic)만 읽습니다.
+꺼짐: YouTube Music·Spotify 등 다른 미디어 앱도 연동합니다.</string>
+
+    <string name="section_battery">5. 배터리 최적화 제외</string>
+    <string name="battery_ok">제외됨 — 화면이 꺼져도 연결이 유지됩니다.</string>
+    <string name="battery_missing">제외 안 됨 — 화면을 끄면 연결이 끊길 수 있습니다. 배터리 최적화 제외를 켜 주세요.</string>
+    <string name="btn_battery_on">배터리 최적화 제외 설정</string>
+    <string name="btn_battery_open">배터리 설정 열기</string>
+    <string name="hint_battery">폴드7 설정 → 배터리 → 백그라운드 제한에서 ‘제한 없음’으로 골라도 됩니다.</string>
+
+    <string name="section_about">개인정보 · 동작 방식</string>
+    <string name="about_body">• 읽는 것: 안드로이드 미디어 세션의 제목·가수·앨범·길이·재생 위치·재생 여부뿐입니다.
+• 하지 않는 것: 음성 녹음, 화면·소리 캡처, 지니뮤직 계정 로그인, 외부 서버 전송.
+• 모든 통신은 127.0.0.1(이 휴대폰) 안에서만 이뤄집니다. 가사 조회는 G2 지니 가사 앱이 lrclib.net 에 직접 합니다.
+• 이 앱은 화면이 꺼져도 서버를 유지하려고 알림을 띄우는 포그라운드 서비스를 씁니다.</string>
+
+    <string name="channel_name">G2 지니 가사 연동</string>
+    <string name="channel_desc">127.0.0.1:5288 로컬 WebSocket 서버가 실행 중임을 알립니다.</string>
+    <string name="notif_title">G2 지니 가사 연동 중</string>
+    <string name="notif_idle_fmt">대기 중 · 127.0.0.1:5288 (연결 %1$d개)</string>
+    <string name="notif_action_stop">중지</string>
+    <string name="toast_permission_needed">알림 권한을 허용해야 서버 상태를 표시할 수 있습니다.</string>
+    <string name="toast_notification_denied">알림 권한이 거부되어 서버를 시작하지 않았습니다.</string>
+</resources>
