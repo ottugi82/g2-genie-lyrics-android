@@ -4,7 +4,6 @@ import android.content.ComponentName
 import android.content.Context
 import android.media.MediaMetadata
 import android.media.session.MediaController
-import android.media.session.MediaSession
 import android.media.session.MediaSessionManager
 import android.media.session.PlaybackState
 import android.os.Handler
@@ -113,7 +112,7 @@ class MediaListenerService : NotificationListenerService() {
 
     @Synchronized
     private fun refreshSessions() {
-        val tokens: List<MediaSession.Token> = try {
+        val controllers: List<MediaController> = try {
             sessionManager.getActiveSessions(componentName)
         } catch (e: SecurityException) {
             Log.w(TAG, "cannot read active sessions (permission?)", e)
@@ -121,8 +120,7 @@ class MediaListenerService : NotificationListenerService() {
         }
 
         // 허용된 패키지의 세션만 남긴다 (MediaController.packageName 으로 확인).
-        val allowed: List<MediaController> = tokens
-            .map { token -> MediaController(this, token) }
+        val allowed: List<MediaController> = controllers
             .filter { controller -> AppPrefs.isAllowedPackage(this, controller.packageName) }
 
         // 사라진 세션은 정리

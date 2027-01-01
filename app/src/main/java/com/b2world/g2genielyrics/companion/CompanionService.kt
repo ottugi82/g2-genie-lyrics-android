@@ -31,6 +31,7 @@ class CompanionService : Service() {
     companion object {
         const val ACTION_START = "com.b2world.g2genielyrics.companion.action.START"
         const val ACTION_STOP = "com.b2world.g2genielyrics.companion.action.STOP"
+        private const val TAG = "G2GenieService"
         private const val CHANNEL_ID = "g2genie_sync"
         private const val NOTIFICATION_ID = 5288
         private const val TICK_MS = 500L
